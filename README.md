@@ -1,19 +1,67 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+Lead Tracker Chrome Extension
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A lightweight Chrome Extension that helps you save and manage important website links (leads) directly from your browser. Whether you're researching, job hunting, or collecting useful resources, this tool keeps your leads organized and just one click away.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+Project Overview
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+The Lead Tracker allows users to:
 
-Happy Coding!
+Add links manually through an input field.
+
+Save the current browser tab instantly.
+
+View all saved leads in a clean, easy-to-read list.
+
+Delete all saved leads at once when needed.
+
+Keep data even after closing the browser using localStorage.
+
+It’s built using HTML, CSS, and JavaScript — with no external frameworks — making it a perfect beginner project for understanding DOM manipulation and browser APIs.
+
+Features
+
+✅ Save leads manually
+✅ Save current tab’s URL
+✅ Delete all saved leads
+✅ Data persists using localStorage
+✅ Simple, responsive, and intuitive UI
+
+What I Learned
+
+Through this project, I learned:
+
+DOM manipulation using JavaScript
+
+How to use localStorage for saving data
+
+Basic Chrome Extension setup and manifest configuration
+
+Handling user input and dynamic list rendering
+
+How to Use This Project
+
+Clone this repository
+
+git clone https://github.com/yourusername/lead-tracker.git
+
+
+Open Chrome and go to:
+
+chrome://extensions/
+
+
+Enable Developer Mode (toggle at the top-right corner).
+
+Click “Load unpacked” and select the folder where you cloned this repo.
+
+The Lead Tracker extension will now appear in your Chrome toolbar.
+
+Use it to:
+
+Type a URL in the input box and click Save Input to store it.
+
+Click Save Tab to instantly save your current tab’s URL.
+
+Click Delete All to clear your leads list.
+
+
